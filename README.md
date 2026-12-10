@@ -1,9 +1,19 @@
-# CSV to JSON Converter
+<div align="center">
+
+<img src="https://img.shields.io/badge/Automa%C3%A7%C3%A3o%20%C2%B7%20Dados-F97316?style=for-the-badge" alt="Automação · Dados">
+
+# CSV → JSON Converter
+
+**Conversão de CSV para JSON com validação de colunas.**
 
 [![Java](https://img.shields.io/badge/Java-17-blue)](https://adoptium.net/)
 [![Maven](https://img.shields.io/badge/Maven-3.9.6-red)](https://maven.apache.org/)
 
-Converte arquivos CSV para JSON com suporte a aspas e validação de colunas.
+[Portfólio de OHenrique](https://github.com/ScxttZarek) · [Código-fonte](https://github.com/ScxttZarek/csv-json-converter)
+
+</div>
+
+---
 
 ## 🚀 Funcionalidades
 
@@ -47,3 +57,7 @@ Maria Oliveira,25,Rio de Janeiro
 ## 📄 Licença
 
 MIT
+
+---
+
+<div align="center">Projeto de <a href="https://github.com/ScxttZarek">OHenrique / ScxttZarek</a></div>
