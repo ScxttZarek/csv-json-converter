@@ -54,6 +54,13 @@ Maria Oliveira,25,Rio de Janeiro
 ]
 ```
 
+## ℹ️ Formato e limitações
+
+- Salve o CSV em UTF-8, com cabeçalhos únicos na primeira linha e vírgula como delimitador.
+- O conversor lê uma linha física por registro; campos com quebras de linha internas não são suportados.
+- Linhas com número incorreto de colunas são ignoradas com um aviso no terminal. Todos os valores do JSON são strings.
+- Se o arquivo de saída já existir, ele será sobrescrito. Omita o segundo argumento para imprimir o JSON no terminal.
+
 ## 📄 Licença
 
 MIT
